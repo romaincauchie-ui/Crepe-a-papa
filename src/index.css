@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 38 60% 95%;
+    --foreground: 25 35% 10%;
+    --card: 38 55% 92%;
+    --card-foreground: 25 35% 10%;
+    --popover: 38 60% 95%;
+    --popover-foreground: 25 35% 10%;
+    --primary: 28 63% 44%;
+    --primary-foreground: 38 60% 95%;
+    --secondary: 38 45% 88%;
+    --secondary-foreground: 25 35% 10%;
+    --muted: 38 35% 85%;
+    --muted-foreground: 25 20% 42%;
+    --accent: 25 75% 52%;
+    --accent-foreground: 38 60% 95%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 30 20% 82%;
+    --input: 30 20% 82%;
+    --ring: 28 63% 44%;
+    --chart-1: 28 63% 44%;
+    --chart-2: 28 40% 30%;
+    --chart-3: 25 30% 12%;
+    --chart-4: 33 25% 88%;
+    --chart-5: 36 33% 97%;
+    --radius: 0.5rem;
+    --sidebar-background: 36 30% 95%;
+    --sidebar-foreground: 25 30% 12%;
+    --sidebar-primary: 28 63% 44%;
+    --sidebar-primary-foreground: 36 33% 97%;
+    --sidebar-accent: 33 25% 88%;
+    --sidebar-accent-foreground: 25 30% 12%;
+    --sidebar-border: 30 20% 82%;
+    --sidebar-ring: 28 63% 44%;
+
+    --font-heading: 'Unbounded', 'Bitter', Georgia, serif;
+    --font-display: 'Unbounded', sans-serif;
+    --font-body: 'Bitter', Georgia, serif;
+    --font-handwritten: 'Caveat', cursive;
+  }
+
+  .dark {
+    --background: 25 25% 8%;
+    --foreground: 36 33% 93%;
+    --card: 25 25% 11%;
+    --card-foreground: 36 33% 93%;
+    --popover: 25 25% 8%;
+    --popover-foreground: 36 33% 93%;
+    --primary: 28 63% 44%;
+    --primary-foreground: 36 33% 97%;
+    --secondary: 25 20% 18%;
+    --secondary-foreground: 36 33% 93%;
+    --muted: 25 15% 18%;
+    --muted-foreground: 30 15% 55%;
+    --accent: 28 40% 30%;
+    --accent-foreground: 36 33% 97%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 25 15% 20%;
+    --input: 25 15% 20%;
+    --ring: 28 63% 44%;
+    --chart-1: 28 63% 44%;
+    --chart-2: 28 40% 30%;
+    --chart-3: 36 33% 93%;
+    --chart-4: 25 20% 18%;
+    --chart-5: 25 25% 8%;
+    --sidebar-background: 25 25% 11%;
+    --sidebar-foreground: 36 33% 93%;
+    --sidebar-primary: 28 63% 44%;
+    --sidebar-primary-foreground: 36 33% 97%;
+    --sidebar-accent: 25 20% 18%;
+    --sidebar-accent-foreground: 36 33% 93%;
+    --sidebar-border: 25 15% 20%;
+    --sidebar-ring: 28 63% 44%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground overflow-x-hidden;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+
+  .font-handwritten {
+    font-family: var(--font-handwritten);
+  }
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary));
+}

@@ -1,0 +1,22 @@
+{
+  "name": "GalleryPhoto",
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "description": "URL de la photo"
+    },
+    "alt": {
+      "type": "string",
+      "description": "Description de la photo"
+    },
+    "order": {
+      "type": "number",
+      "description": "Ordre d'affichage"
+    }
+  },
+  "required": [
+    "url",
+    "alt"
+  ]
+}

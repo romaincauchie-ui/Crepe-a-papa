@@ -1,0 +1,63 @@
+{
+  "name": "MenuItem",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nom du plat"
+    },
+    "desc": {
+      "type": "string",
+      "description": "Description"
+    },
+    "price": {
+      "type": "string",
+      "description": "Prix (ex: 12,50 \u20ac)"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "entrees",
+        "salees",
+        "sucrees",
+        "salades",
+        "glaces",
+        "boissons",
+        "suggestions"
+      ],
+      "description": "Cat\u00e9gorie"
+    },
+    "subcategory": {
+      "type": "string",
+      "enum": [
+        "softs",
+        "bieres",
+        "cidres",
+        "gins",
+        "cocktails_mocktails",
+        "rhums",
+        "whiskys",
+        "liqueurs_amaretto",
+        "vins_champagnes",
+        "boissons_chaudes",
+        "thes",
+        "infusions"
+      ],
+      "description": "Sous-cat\u00e9gorie (pour les boissons)"
+    },
+    "available": {
+      "type": "boolean",
+      "default": true,
+      "description": "Disponible"
+    },
+    "order": {
+      "type": "number",
+      "description": "Ordre d'affichage"
+    }
+  },
+  "required": [
+    "name",
+    "price",
+    "category"
+  ]
+}

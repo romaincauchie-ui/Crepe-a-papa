@@ -1,0 +1,30 @@
+{
+  "name": "MenuStar",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nom de la cr\u00eape"
+    },
+    "desc": {
+      "type": "string",
+      "description": "Description (ingr\u00e9dients)"
+    },
+    "price": {
+      "type": "string",
+      "description": "Prix (ex: 12,50 \u20ac)"
+    },
+    "image": {
+      "type": "string",
+      "description": "URL de la photo"
+    },
+    "order": {
+      "type": "number",
+      "description": "Ordre d'affichage"
+    }
+  },
+  "required": [
+    "name",
+    "price"
+  ]
+}

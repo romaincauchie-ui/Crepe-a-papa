@@ -1,0 +1,65 @@
+{
+  "name": "CustomCrepe",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "sucree",
+        "salee"
+      ],
+      "description": "Type de cr\u00eape"
+    },
+    "basePrice": {
+      "type": "string",
+      "description": "Prix de base (ex: 5,50\u20ac)"
+    },
+    "dough": {
+      "type": "string",
+      "description": "Description de la p\u00e2te"
+    },
+    "bases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "price": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "Liste des bases disponibles"
+    },
+    "supplements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string"
+          },
+          "price": {
+            "type": "string"
+          },
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "Cat\u00e9gories de suppl\u00e9ments avec prix et items"
+    },
+    "available": {
+      "type": "boolean",
+      "default": true,
+      "description": "Disponible"
+    }
+  },
+  "required": [
+    "type",
+    "basePrice",
+    "dough"
+  ]
+}
